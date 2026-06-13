@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "extends": "@utils/ts-config",
+  "include": ["**/*", ".intlayer/**/*.ts"],
+  "exclude": ["node_modules", "dist"],
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "esModuleInterop": true,
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "allowSyntheticDefaultImports": true,
+    "strictNullChecks": true,
+    "moduleResolution": "Bundler",
+    "module": "Preserve",
+    "outDir": "dist",
+    "skipLibCheck": true,
+    "paths": {
+      "@controllers/*": ["src/controllers/*"],
+      "@services/*": ["src/services/*"],
+      "@routes/*": ["src/routes/*"],
+      "@webhooks/*": ["src/webhooks/*"],
+      "@middlewares/*": ["src/middlewares/*"],
+      "@logger": ["src/logger/index"],
+      "@schemas/*": ["src/schemas/*"],
+      "@emails/*": ["src/emails/*"],
+      "@utils/*": ["src/utils/*"],
+      "@/*": ["src/*"]
+    }
+  }
+}

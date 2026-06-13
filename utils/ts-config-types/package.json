@@ -1,0 +1,16 @@
+{
+  "name": "@utils/ts-config-types",
+  "version": "1.0.4",
+  "private": true,
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "sideEffects": false,
+  "main": "./tsconfig.json",
+  "module": "./tsconfig.json",
+  "scripts": {},
+  "devDependencies": {
+    "@utils/ts-config": "workspace:*",
+    "typescript": "6.0.3"
+  }
+}

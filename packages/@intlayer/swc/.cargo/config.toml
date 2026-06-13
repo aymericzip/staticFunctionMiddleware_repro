@@ -1,0 +1,5 @@
+[alias]
+# Build the Wasm plugin binary for Next.js / SWC (wasi target).
+build-wasip1 = "build --target wasm32-wasip1 --features plugin"
+# Build the Wasm plugin binary for wasm32-unknown-unknown targets.
+build-wasm32 = "build --target wasm32-unknown-unknown --features plugin"

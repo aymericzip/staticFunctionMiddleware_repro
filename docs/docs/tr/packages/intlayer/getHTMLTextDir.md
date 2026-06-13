@@ -1,0 +1,86 @@
+---
+createdAt: 2025-09-07
+updatedAt: 2025-09-07
+title: getHTMLTextDir Fonksiyonu Dokümantasyonu | intlayer
+description: intlayer paketinde getHTMLTextDir fonksiyonunun nasıl kullanılacağını görün
+keywords:
+  - getHTMLTextDir
+  - çeviri
+  - Intlayer
+  - intlayer
+  - Uluslararasılaştırma
+  - Dokümantasyon
+  - Next.js
+  - JavaScript
+  - React
+slugs:
+  - doc
+  - packages
+  - intlayer
+  - getHTMLTextDir
+history:
+  - version: 5.5.10
+    date: 2025-06-29
+    changes: "Geçmiş başlatıldı"
+author: aymericzip
+---
+
+# Dokümantasyon: `intlayer` Paketinde `getHTMLTextDir` Fonksiyonu
+
+## Açıklama
+
+`getHTMLTextDir` fonksiyonu, sağlanan yerel ayara göre metin yönünü (`ltr`, `rtl` veya `auto`) belirler. Geliştiricilerin HTML'de `dir` özelliğini doğru metin işleme için ayarlamasına yardımcı olmak için tasarlanmıştır.
+
+## Parametreler
+
+- `locale?: Locales`
+  - **Açıklama**: Metin yönünü belirlemek için kullanılan yerel ayar dizesi (örneğin, `Locales.ENGLISH`, `Locales.ARABIC`).
+  - **Tür**: `Locales` (isteğe bağlı)
+
+## Döndürür
+
+- **Tür**: `Dir` (`'ltr' | 'rtl' | 'auto'`)
+- **Açıklama**: Yerel ayara karşılık gelen metin yönü:
+  - `'ltr'` soldan sağa diller için.
+  - `'rtl'` sağdan sola diller için.
+  - `'auto'` yerel ayar tanınmazsa.
+
+## Kullanım Örneği
+
+### Metin Yönünü Belirleme
+
+```typescript codeFormat={["typescript", "esm", "commonjs"]}
+import { getHTMLTextDir } from "intlayer";
+
+getHTMLTextDir(Locales.ENGLISH); // Çıktı: "ltr"
+getHTMLTextDir(Locales.FRENCH); // Çıktı: "ltr"
+getHTMLTextDir(Locales.ARABIC); // Çıktı: "rtl"
+```
+
+## Kenar Durumları
+
+- **Yerel Ayar Sağlanmadı:**
+  - `locale` `undefined` olduğunda fonksiyon `'auto'` döndürür.
+
+- **Tanınmayan Yerel Ayar:**
+  - Tanınmayan yerel ayarlar için fonksiyon varsayılan olarak `'auto'` döndürür.
+
+## Bileşenlerde Kullanım:
+
+`getHTMLTextDir` fonksiyonu, yerel ayara göre HTML belgesinde `dir` özelliğini dinamik olarak ayarlamak için kullanılabilir.
+
+```tsx codeFormat={["typescript", "esm", "commonjs"]}
+import type { FC } from "react";
+import { getHTMLTextDir, type Locales } from "intlayer";
+
+export const HTMLLayout: FC<PropsWithChildren<{ locale: Locales }>> = ({
+  children,
+  locale,
+}) => (
+  <html dir={getHTMLTextDir(locale)} locale={locale}>
+    <body>{children}</body>
+  </html>
+);
+```
+
+Yukarıdaki örnekte, `dir` özelliği yerel ayara göre dinamik olarak ayarlanır.

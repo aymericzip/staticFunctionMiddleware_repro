@@ -1,0 +1,45 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# build
+dist
+
+# dependencies
+node_modules
+
+# testing
+/coverage
+
+# misc
+.DS_Store
+*.pem
+
+# Intlater
+.intlayer
+dictionaries
+
+# env
+.env
+.env.*
+!.env.template
+
+# eslint
+.eslintcache
+
+# biome
+.biome
+
+# service-worker
+sw.js
+workbox-*.js
+
+# turbo
+.turbo
+
+# svelte
+.svelte-kit
+
+# cursor
+.cursor/worktree
+
+# ___ files (Used just to keep some files in local for dev)
+___*
