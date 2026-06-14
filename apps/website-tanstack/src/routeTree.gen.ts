@@ -27,7 +27,6 @@ import { Route as Char123LocaleChar125DocRawSplatRouteImport } from './routes/{-
 import { Route as Char123LocaleChar125BlogRawSplatRouteImport } from './routes/{-$locale}/blog/raw/$'
 import { Route as Char123LocaleChar125DocsFrequentQuestionsSplatRouteImport } from './routes/{-$locale}/_docs/frequent-questions/$'
 import { Route as Char123LocaleChar125DocsDocSearchRouteImport } from './routes/{-$locale}/_docs/doc/search'
-import { Route as Char123LocaleChar125DocsDocChatRouteImport } from './routes/{-$locale}/_docs/doc/chat'
 import { Route as Char123LocaleChar125DocsDocSplatRouteImport } from './routes/{-$locale}/_docs/doc/$'
 import { Route as Char123LocaleChar125DocsBlogSearchRouteImport } from './routes/{-$locale}/_docs/blog/search'
 import { Route as Char123LocaleChar125DocsBlogSplatRouteImport } from './routes/{-$locale}/_docs/blog/$'
@@ -132,12 +131,6 @@ const Char123LocaleChar125DocsDocSearchRoute =
     path: '/doc/search',
     getParentRoute: () => Char123LocaleChar125DocsRouteRoute,
   } as any)
-const Char123LocaleChar125DocsDocChatRoute =
-  Char123LocaleChar125DocsDocChatRouteImport.update({
-    id: '/doc/chat',
-    path: '/doc/chat',
-    getParentRoute: () => Char123LocaleChar125DocsRouteRoute,
-  } as any)
 const Char123LocaleChar125DocsDocSplatRoute =
   Char123LocaleChar125DocsDocSplatRouteImport.update({
     id: '/doc/$',
@@ -171,7 +164,6 @@ export interface FileRoutesByFullPath {
   '/{-$locale}/blog/$': typeof Char123LocaleChar125DocsBlogSplatRoute
   '/{-$locale}/blog/search': typeof Char123LocaleChar125DocsBlogSearchRoute
   '/{-$locale}/doc/$': typeof Char123LocaleChar125DocsDocSplatRoute
-  '/{-$locale}/doc/chat': typeof Char123LocaleChar125DocsDocChatRoute
   '/{-$locale}/doc/search': typeof Char123LocaleChar125DocsDocSearchRoute
   '/{-$locale}/frequent-questions/$': typeof Char123LocaleChar125DocsFrequentQuestionsSplatRoute
   '/{-$locale}/blog/raw/$': typeof Char123LocaleChar125BlogRawSplatRoute
@@ -193,7 +185,6 @@ export interface FileRoutesByTo {
   '/{-$locale}/blog/$': typeof Char123LocaleChar125DocsBlogSplatRoute
   '/{-$locale}/blog/search': typeof Char123LocaleChar125DocsBlogSearchRoute
   '/{-$locale}/doc/$': typeof Char123LocaleChar125DocsDocSplatRoute
-  '/{-$locale}/doc/chat': typeof Char123LocaleChar125DocsDocChatRoute
   '/{-$locale}/doc/search': typeof Char123LocaleChar125DocsDocSearchRoute
   '/{-$locale}/frequent-questions/$': typeof Char123LocaleChar125DocsFrequentQuestionsSplatRoute
   '/{-$locale}/blog/raw/$': typeof Char123LocaleChar125BlogRawSplatRoute
@@ -218,7 +209,6 @@ export interface FileRoutesById {
   '/{-$locale}/_docs/blog/$': typeof Char123LocaleChar125DocsBlogSplatRoute
   '/{-$locale}/_docs/blog/search': typeof Char123LocaleChar125DocsBlogSearchRoute
   '/{-$locale}/_docs/doc/$': typeof Char123LocaleChar125DocsDocSplatRoute
-  '/{-$locale}/_docs/doc/chat': typeof Char123LocaleChar125DocsDocChatRoute
   '/{-$locale}/_docs/doc/search': typeof Char123LocaleChar125DocsDocSearchRoute
   '/{-$locale}/_docs/frequent-questions/$': typeof Char123LocaleChar125DocsFrequentQuestionsSplatRoute
   '/{-$locale}/blog/raw/$': typeof Char123LocaleChar125BlogRawSplatRoute
@@ -243,7 +233,6 @@ export interface FileRouteTypes {
     | '/{-$locale}/blog/$'
     | '/{-$locale}/blog/search'
     | '/{-$locale}/doc/$'
-    | '/{-$locale}/doc/chat'
     | '/{-$locale}/doc/search'
     | '/{-$locale}/frequent-questions/$'
     | '/{-$locale}/blog/raw/$'
@@ -265,7 +254,6 @@ export interface FileRouteTypes {
     | '/{-$locale}/blog/$'
     | '/{-$locale}/blog/search'
     | '/{-$locale}/doc/$'
-    | '/{-$locale}/doc/chat'
     | '/{-$locale}/doc/search'
     | '/{-$locale}/frequent-questions/$'
     | '/{-$locale}/blog/raw/$'
@@ -289,7 +277,6 @@ export interface FileRouteTypes {
     | '/{-$locale}/_docs/blog/$'
     | '/{-$locale}/_docs/blog/search'
     | '/{-$locale}/_docs/doc/$'
-    | '/{-$locale}/_docs/doc/chat'
     | '/{-$locale}/_docs/doc/search'
     | '/{-$locale}/_docs/frequent-questions/$'
     | '/{-$locale}/blog/raw/$'
@@ -438,13 +425,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char123LocaleChar125DocsDocSearchRouteImport
       parentRoute: typeof Char123LocaleChar125DocsRouteRoute
     }
-    '/{-$locale}/_docs/doc/chat': {
-      id: '/{-$locale}/_docs/doc/chat'
-      path: '/doc/chat'
-      fullPath: '/{-$locale}/doc/chat'
-      preLoaderRoute: typeof Char123LocaleChar125DocsDocChatRouteImport
-      parentRoute: typeof Char123LocaleChar125DocsRouteRoute
-    }
     '/{-$locale}/_docs/doc/$': {
       id: '/{-$locale}/_docs/doc/$'
       path: '/doc/$'
@@ -473,7 +453,6 @@ interface Char123LocaleChar125DocsRouteRouteChildren {
   Char123LocaleChar125DocsBlogSplatRoute: typeof Char123LocaleChar125DocsBlogSplatRoute
   Char123LocaleChar125DocsBlogSearchRoute: typeof Char123LocaleChar125DocsBlogSearchRoute
   Char123LocaleChar125DocsDocSplatRoute: typeof Char123LocaleChar125DocsDocSplatRoute
-  Char123LocaleChar125DocsDocChatRoute: typeof Char123LocaleChar125DocsDocChatRoute
   Char123LocaleChar125DocsDocSearchRoute: typeof Char123LocaleChar125DocsDocSearchRoute
   Char123LocaleChar125DocsFrequentQuestionsSplatRoute: typeof Char123LocaleChar125DocsFrequentQuestionsSplatRoute
   Char123LocaleChar125DocsBlogIndexRoute: typeof Char123LocaleChar125DocsBlogIndexRoute
@@ -488,7 +467,6 @@ const Char123LocaleChar125DocsRouteRouteChildren: Char123LocaleChar125DocsRouteR
       Char123LocaleChar125DocsBlogSearchRoute,
     Char123LocaleChar125DocsDocSplatRoute:
       Char123LocaleChar125DocsDocSplatRoute,
-    Char123LocaleChar125DocsDocChatRoute: Char123LocaleChar125DocsDocChatRoute,
     Char123LocaleChar125DocsDocSearchRoute:
       Char123LocaleChar125DocsDocSearchRoute,
     Char123LocaleChar125DocsFrequentQuestionsSplatRoute:
