@@ -1,8 +1,0 @@
-{
-  "$schema": "https://json.schemastore.org/tsconfig",
-  "extends": "@utils/ts-config",
-  "include": ["src/**/*", "types/**/*"],
-  "compilerOptions": {
-    "baseUrl": "."
-  }
-}

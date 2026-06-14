@@ -15,22 +15,10 @@ import { Route as PostsDotjsonRouteImport } from './routes/posts[.]json'
 import { Route as FeedDotxmlRouteImport } from './routes/feed[.]xml'
 import { Route as Char123LocaleChar125RouteRouteImport } from './routes/{-$locale}/route'
 import { Route as Char123LocaleChar125IndexRouteImport } from './routes/{-$locale}/index'
-import { Route as Char123LocaleChar125TranslateRouteImport } from './routes/{-$locale}/translate'
-import { Route as Char123LocaleChar125TmsRouteImport } from './routes/{-$locale}/tms'
-import { Route as Char123LocaleChar125I18nSeoScannerRouteImport } from './routes/{-$locale}/i18n-seo-scanner'
-import { Route as Char123LocaleChar125DemoRouteImport } from './routes/{-$locale}/demo'
-import { Route as Char123LocaleChar125ContributorsRouteImport } from './routes/{-$locale}/contributors'
-import { Route as Char123LocaleChar125CmsRouteImport } from './routes/{-$locale}/cms'
 import { Route as Char123LocaleChar125SplatRouteImport } from './routes/{-$locale}/$'
 import { Route as ApiHealthRouteImport } from './routes/api/health'
 import { Route as ApiBaiduPushRouteImport } from './routes/api/baidu-push'
-import { Route as Char123LocaleChar125PlaygroundRouteRouteImport } from './routes/{-$locale}/_playground/route'
 import { Route as Char123LocaleChar125DocsRouteRouteImport } from './routes/{-$locale}/_docs/route'
-import { Route as Char123LocaleChar125PlaygroundPlaygroundRouteImport } from './routes/{-$locale}/_playground/playground'
-import { Route as Char123LocaleChar125DocsTermsOfServiceDotmdRouteImport } from './routes/{-$locale}/_docs/terms-of-service[.]md'
-import { Route as Char123LocaleChar125DocsTermsOfServiceRouteImport } from './routes/{-$locale}/_docs/terms-of-service'
-import { Route as Char123LocaleChar125DocsPrivacyNoticeDotmdRouteImport } from './routes/{-$locale}/_docs/privacy-notice[.]md'
-import { Route as Char123LocaleChar125DocsPrivacyNoticeRouteImport } from './routes/{-$locale}/_docs/privacy-notice'
 import { Route as ApiProxyAhrefsAnalyticsRouteImport } from './routes/api/proxy/ahrefs-analytics'
 import { Route as Char123LocaleChar125DocsFrequentQuestionsIndexRouteImport } from './routes/{-$locale}/_docs/frequent-questions/index'
 import { Route as Char123LocaleChar125DocsBlogIndexRouteImport } from './routes/{-$locale}/_docs/blog/index'
@@ -76,40 +64,6 @@ const Char123LocaleChar125IndexRoute =
     path: '/',
     getParentRoute: () => Char123LocaleChar125RouteRoute,
   } as any)
-const Char123LocaleChar125TranslateRoute =
-  Char123LocaleChar125TranslateRouteImport.update({
-    id: '/translate',
-    path: '/translate',
-    getParentRoute: () => Char123LocaleChar125RouteRoute,
-  } as any)
-const Char123LocaleChar125TmsRoute = Char123LocaleChar125TmsRouteImport.update({
-  id: '/tms',
-  path: '/tms',
-  getParentRoute: () => Char123LocaleChar125RouteRoute,
-} as any)
-const Char123LocaleChar125I18nSeoScannerRoute =
-  Char123LocaleChar125I18nSeoScannerRouteImport.update({
-    id: '/i18n-seo-scanner',
-    path: '/i18n-seo-scanner',
-    getParentRoute: () => Char123LocaleChar125RouteRoute,
-  } as any)
-const Char123LocaleChar125DemoRoute =
-  Char123LocaleChar125DemoRouteImport.update({
-    id: '/demo',
-    path: '/demo',
-    getParentRoute: () => Char123LocaleChar125RouteRoute,
-  } as any)
-const Char123LocaleChar125ContributorsRoute =
-  Char123LocaleChar125ContributorsRouteImport.update({
-    id: '/contributors',
-    path: '/contributors',
-    getParentRoute: () => Char123LocaleChar125RouteRoute,
-  } as any)
-const Char123LocaleChar125CmsRoute = Char123LocaleChar125CmsRouteImport.update({
-  id: '/cms',
-  path: '/cms',
-  getParentRoute: () => Char123LocaleChar125RouteRoute,
-} as any)
 const Char123LocaleChar125SplatRoute =
   Char123LocaleChar125SplatRouteImport.update({
     id: '/$',
@@ -126,45 +80,10 @@ const ApiBaiduPushRoute = ApiBaiduPushRouteImport.update({
   path: '/api/baidu-push',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Char123LocaleChar125PlaygroundRouteRoute =
-  Char123LocaleChar125PlaygroundRouteRouteImport.update({
-    id: '/_playground',
-    getParentRoute: () => Char123LocaleChar125RouteRoute,
-  } as any)
 const Char123LocaleChar125DocsRouteRoute =
   Char123LocaleChar125DocsRouteRouteImport.update({
     id: '/_docs',
     getParentRoute: () => Char123LocaleChar125RouteRoute,
-  } as any)
-const Char123LocaleChar125PlaygroundPlaygroundRoute =
-  Char123LocaleChar125PlaygroundPlaygroundRouteImport.update({
-    id: '/playground',
-    path: '/playground',
-    getParentRoute: () => Char123LocaleChar125PlaygroundRouteRoute,
-  } as any)
-const Char123LocaleChar125DocsTermsOfServiceDotmdRoute =
-  Char123LocaleChar125DocsTermsOfServiceDotmdRouteImport.update({
-    id: '/terms-of-service.md',
-    path: '/terms-of-service.md',
-    getParentRoute: () => Char123LocaleChar125DocsRouteRoute,
-  } as any)
-const Char123LocaleChar125DocsTermsOfServiceRoute =
-  Char123LocaleChar125DocsTermsOfServiceRouteImport.update({
-    id: '/terms-of-service',
-    path: '/terms-of-service',
-    getParentRoute: () => Char123LocaleChar125DocsRouteRoute,
-  } as any)
-const Char123LocaleChar125DocsPrivacyNoticeDotmdRoute =
-  Char123LocaleChar125DocsPrivacyNoticeDotmdRouteImport.update({
-    id: '/privacy-notice.md',
-    path: '/privacy-notice.md',
-    getParentRoute: () => Char123LocaleChar125DocsRouteRoute,
-  } as any)
-const Char123LocaleChar125DocsPrivacyNoticeRoute =
-  Char123LocaleChar125DocsPrivacyNoticeRouteImport.update({
-    id: '/privacy-notice',
-    path: '/privacy-notice',
-    getParentRoute: () => Char123LocaleChar125DocsRouteRoute,
   } as any)
 const ApiProxyAhrefsAnalyticsRoute = ApiProxyAhrefsAnalyticsRouteImport.update({
   id: '/api/proxy/ahrefs-analytics',
@@ -247,19 +166,8 @@ export interface FileRoutesByFullPath {
   '/api/baidu-push': typeof ApiBaiduPushRoute
   '/api/health': typeof ApiHealthRoute
   '/{-$locale}/$': typeof Char123LocaleChar125SplatRoute
-  '/{-$locale}/cms': typeof Char123LocaleChar125CmsRoute
-  '/{-$locale}/contributors': typeof Char123LocaleChar125ContributorsRoute
-  '/{-$locale}/demo': typeof Char123LocaleChar125DemoRoute
-  '/{-$locale}/i18n-seo-scanner': typeof Char123LocaleChar125I18nSeoScannerRoute
-  '/{-$locale}/tms': typeof Char123LocaleChar125TmsRoute
-  '/{-$locale}/translate': typeof Char123LocaleChar125TranslateRoute
   '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
   '/api/proxy/ahrefs-analytics': typeof ApiProxyAhrefsAnalyticsRoute
-  '/{-$locale}/privacy-notice': typeof Char123LocaleChar125DocsPrivacyNoticeRoute
-  '/{-$locale}/privacy-notice.md': typeof Char123LocaleChar125DocsPrivacyNoticeDotmdRoute
-  '/{-$locale}/terms-of-service': typeof Char123LocaleChar125DocsTermsOfServiceRoute
-  '/{-$locale}/terms-of-service.md': typeof Char123LocaleChar125DocsTermsOfServiceDotmdRoute
-  '/{-$locale}/playground': typeof Char123LocaleChar125PlaygroundPlaygroundRoute
   '/{-$locale}/blog/$': typeof Char123LocaleChar125DocsBlogSplatRoute
   '/{-$locale}/blog/search': typeof Char123LocaleChar125DocsBlogSearchRoute
   '/{-$locale}/doc/$': typeof Char123LocaleChar125DocsDocSplatRoute
@@ -281,18 +189,7 @@ export interface FileRoutesByTo {
   '/api/baidu-push': typeof ApiBaiduPushRoute
   '/api/health': typeof ApiHealthRoute
   '/{-$locale}/$': typeof Char123LocaleChar125SplatRoute
-  '/{-$locale}/cms': typeof Char123LocaleChar125CmsRoute
-  '/{-$locale}/contributors': typeof Char123LocaleChar125ContributorsRoute
-  '/{-$locale}/demo': typeof Char123LocaleChar125DemoRoute
-  '/{-$locale}/i18n-seo-scanner': typeof Char123LocaleChar125I18nSeoScannerRoute
-  '/{-$locale}/tms': typeof Char123LocaleChar125TmsRoute
-  '/{-$locale}/translate': typeof Char123LocaleChar125TranslateRoute
   '/api/proxy/ahrefs-analytics': typeof ApiProxyAhrefsAnalyticsRoute
-  '/{-$locale}/privacy-notice': typeof Char123LocaleChar125DocsPrivacyNoticeRoute
-  '/{-$locale}/privacy-notice.md': typeof Char123LocaleChar125DocsPrivacyNoticeDotmdRoute
-  '/{-$locale}/terms-of-service': typeof Char123LocaleChar125DocsTermsOfServiceRoute
-  '/{-$locale}/terms-of-service.md': typeof Char123LocaleChar125DocsTermsOfServiceDotmdRoute
-  '/{-$locale}/playground': typeof Char123LocaleChar125PlaygroundPlaygroundRoute
   '/{-$locale}/blog/$': typeof Char123LocaleChar125DocsBlogSplatRoute
   '/{-$locale}/blog/search': typeof Char123LocaleChar125DocsBlogSearchRoute
   '/{-$locale}/doc/$': typeof Char123LocaleChar125DocsDocSplatRoute
@@ -313,23 +210,11 @@ export interface FileRoutesById {
   '/robots.txt': typeof RobotsDottxtRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/{-$locale}/_docs': typeof Char123LocaleChar125DocsRouteRouteWithChildren
-  '/{-$locale}/_playground': typeof Char123LocaleChar125PlaygroundRouteRouteWithChildren
   '/api/baidu-push': typeof ApiBaiduPushRoute
   '/api/health': typeof ApiHealthRoute
   '/{-$locale}/$': typeof Char123LocaleChar125SplatRoute
-  '/{-$locale}/cms': typeof Char123LocaleChar125CmsRoute
-  '/{-$locale}/contributors': typeof Char123LocaleChar125ContributorsRoute
-  '/{-$locale}/demo': typeof Char123LocaleChar125DemoRoute
-  '/{-$locale}/i18n-seo-scanner': typeof Char123LocaleChar125I18nSeoScannerRoute
-  '/{-$locale}/tms': typeof Char123LocaleChar125TmsRoute
-  '/{-$locale}/translate': typeof Char123LocaleChar125TranslateRoute
   '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
   '/api/proxy/ahrefs-analytics': typeof ApiProxyAhrefsAnalyticsRoute
-  '/{-$locale}/_docs/privacy-notice': typeof Char123LocaleChar125DocsPrivacyNoticeRoute
-  '/{-$locale}/_docs/privacy-notice.md': typeof Char123LocaleChar125DocsPrivacyNoticeDotmdRoute
-  '/{-$locale}/_docs/terms-of-service': typeof Char123LocaleChar125DocsTermsOfServiceRoute
-  '/{-$locale}/_docs/terms-of-service.md': typeof Char123LocaleChar125DocsTermsOfServiceDotmdRoute
-  '/{-$locale}/_playground/playground': typeof Char123LocaleChar125PlaygroundPlaygroundRoute
   '/{-$locale}/_docs/blog/$': typeof Char123LocaleChar125DocsBlogSplatRoute
   '/{-$locale}/_docs/blog/search': typeof Char123LocaleChar125DocsBlogSearchRoute
   '/{-$locale}/_docs/doc/$': typeof Char123LocaleChar125DocsDocSplatRoute
@@ -353,19 +238,8 @@ export interface FileRouteTypes {
     | '/api/baidu-push'
     | '/api/health'
     | '/{-$locale}/$'
-    | '/{-$locale}/cms'
-    | '/{-$locale}/contributors'
-    | '/{-$locale}/demo'
-    | '/{-$locale}/i18n-seo-scanner'
-    | '/{-$locale}/tms'
-    | '/{-$locale}/translate'
     | '/{-$locale}/'
     | '/api/proxy/ahrefs-analytics'
-    | '/{-$locale}/privacy-notice'
-    | '/{-$locale}/privacy-notice.md'
-    | '/{-$locale}/terms-of-service'
-    | '/{-$locale}/terms-of-service.md'
-    | '/{-$locale}/playground'
     | '/{-$locale}/blog/$'
     | '/{-$locale}/blog/search'
     | '/{-$locale}/doc/$'
@@ -387,18 +261,7 @@ export interface FileRouteTypes {
     | '/api/baidu-push'
     | '/api/health'
     | '/{-$locale}/$'
-    | '/{-$locale}/cms'
-    | '/{-$locale}/contributors'
-    | '/{-$locale}/demo'
-    | '/{-$locale}/i18n-seo-scanner'
-    | '/{-$locale}/tms'
-    | '/{-$locale}/translate'
     | '/api/proxy/ahrefs-analytics'
-    | '/{-$locale}/privacy-notice'
-    | '/{-$locale}/privacy-notice.md'
-    | '/{-$locale}/terms-of-service'
-    | '/{-$locale}/terms-of-service.md'
-    | '/{-$locale}/playground'
     | '/{-$locale}/blog/$'
     | '/{-$locale}/blog/search'
     | '/{-$locale}/doc/$'
@@ -418,23 +281,11 @@ export interface FileRouteTypes {
     | '/robots.txt'
     | '/sitemap.xml'
     | '/{-$locale}/_docs'
-    | '/{-$locale}/_playground'
     | '/api/baidu-push'
     | '/api/health'
     | '/{-$locale}/$'
-    | '/{-$locale}/cms'
-    | '/{-$locale}/contributors'
-    | '/{-$locale}/demo'
-    | '/{-$locale}/i18n-seo-scanner'
-    | '/{-$locale}/tms'
-    | '/{-$locale}/translate'
     | '/{-$locale}/'
     | '/api/proxy/ahrefs-analytics'
-    | '/{-$locale}/_docs/privacy-notice'
-    | '/{-$locale}/_docs/privacy-notice.md'
-    | '/{-$locale}/_docs/terms-of-service'
-    | '/{-$locale}/_docs/terms-of-service.md'
-    | '/{-$locale}/_playground/playground'
     | '/{-$locale}/_docs/blog/$'
     | '/{-$locale}/_docs/blog/search'
     | '/{-$locale}/_docs/doc/$'
@@ -503,48 +354,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Char123LocaleChar125IndexRouteImport
       parentRoute: typeof Char123LocaleChar125RouteRoute
     }
-    '/{-$locale}/translate': {
-      id: '/{-$locale}/translate'
-      path: '/translate'
-      fullPath: '/{-$locale}/translate'
-      preLoaderRoute: typeof Char123LocaleChar125TranslateRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
-    '/{-$locale}/tms': {
-      id: '/{-$locale}/tms'
-      path: '/tms'
-      fullPath: '/{-$locale}/tms'
-      preLoaderRoute: typeof Char123LocaleChar125TmsRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
-    '/{-$locale}/i18n-seo-scanner': {
-      id: '/{-$locale}/i18n-seo-scanner'
-      path: '/i18n-seo-scanner'
-      fullPath: '/{-$locale}/i18n-seo-scanner'
-      preLoaderRoute: typeof Char123LocaleChar125I18nSeoScannerRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
-    '/{-$locale}/demo': {
-      id: '/{-$locale}/demo'
-      path: '/demo'
-      fullPath: '/{-$locale}/demo'
-      preLoaderRoute: typeof Char123LocaleChar125DemoRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
-    '/{-$locale}/contributors': {
-      id: '/{-$locale}/contributors'
-      path: '/contributors'
-      fullPath: '/{-$locale}/contributors'
-      preLoaderRoute: typeof Char123LocaleChar125ContributorsRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
-    '/{-$locale}/cms': {
-      id: '/{-$locale}/cms'
-      path: '/cms'
-      fullPath: '/{-$locale}/cms'
-      preLoaderRoute: typeof Char123LocaleChar125CmsRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
     '/{-$locale}/$': {
       id: '/{-$locale}/$'
       path: '/$'
@@ -566,54 +375,12 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiBaiduPushRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/{-$locale}/_playground': {
-      id: '/{-$locale}/_playground'
-      path: ''
-      fullPath: '/{-$locale}'
-      preLoaderRoute: typeof Char123LocaleChar125PlaygroundRouteRouteImport
-      parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
     '/{-$locale}/_docs': {
       id: '/{-$locale}/_docs'
       path: ''
       fullPath: '/{-$locale}'
       preLoaderRoute: typeof Char123LocaleChar125DocsRouteRouteImport
       parentRoute: typeof Char123LocaleChar125RouteRoute
-    }
-    '/{-$locale}/_playground/playground': {
-      id: '/{-$locale}/_playground/playground'
-      path: '/playground'
-      fullPath: '/{-$locale}/playground'
-      preLoaderRoute: typeof Char123LocaleChar125PlaygroundPlaygroundRouteImport
-      parentRoute: typeof Char123LocaleChar125PlaygroundRouteRoute
-    }
-    '/{-$locale}/_docs/terms-of-service.md': {
-      id: '/{-$locale}/_docs/terms-of-service.md'
-      path: '/terms-of-service.md'
-      fullPath: '/{-$locale}/terms-of-service.md'
-      preLoaderRoute: typeof Char123LocaleChar125DocsTermsOfServiceDotmdRouteImport
-      parentRoute: typeof Char123LocaleChar125DocsRouteRoute
-    }
-    '/{-$locale}/_docs/terms-of-service': {
-      id: '/{-$locale}/_docs/terms-of-service'
-      path: '/terms-of-service'
-      fullPath: '/{-$locale}/terms-of-service'
-      preLoaderRoute: typeof Char123LocaleChar125DocsTermsOfServiceRouteImport
-      parentRoute: typeof Char123LocaleChar125DocsRouteRoute
-    }
-    '/{-$locale}/_docs/privacy-notice.md': {
-      id: '/{-$locale}/_docs/privacy-notice.md'
-      path: '/privacy-notice.md'
-      fullPath: '/{-$locale}/privacy-notice.md'
-      preLoaderRoute: typeof Char123LocaleChar125DocsPrivacyNoticeDotmdRouteImport
-      parentRoute: typeof Char123LocaleChar125DocsRouteRoute
-    }
-    '/{-$locale}/_docs/privacy-notice': {
-      id: '/{-$locale}/_docs/privacy-notice'
-      path: '/privacy-notice'
-      fullPath: '/{-$locale}/privacy-notice'
-      preLoaderRoute: typeof Char123LocaleChar125DocsPrivacyNoticeRouteImport
-      parentRoute: typeof Char123LocaleChar125DocsRouteRoute
     }
     '/api/proxy/ahrefs-analytics': {
       id: '/api/proxy/ahrefs-analytics'
@@ -703,10 +470,6 @@ declare module '@tanstack/react-router' {
 }
 
 interface Char123LocaleChar125DocsRouteRouteChildren {
-  Char123LocaleChar125DocsPrivacyNoticeRoute: typeof Char123LocaleChar125DocsPrivacyNoticeRoute
-  Char123LocaleChar125DocsPrivacyNoticeDotmdRoute: typeof Char123LocaleChar125DocsPrivacyNoticeDotmdRoute
-  Char123LocaleChar125DocsTermsOfServiceRoute: typeof Char123LocaleChar125DocsTermsOfServiceRoute
-  Char123LocaleChar125DocsTermsOfServiceDotmdRoute: typeof Char123LocaleChar125DocsTermsOfServiceDotmdRoute
   Char123LocaleChar125DocsBlogSplatRoute: typeof Char123LocaleChar125DocsBlogSplatRoute
   Char123LocaleChar125DocsBlogSearchRoute: typeof Char123LocaleChar125DocsBlogSearchRoute
   Char123LocaleChar125DocsDocSplatRoute: typeof Char123LocaleChar125DocsDocSplatRoute
@@ -719,14 +482,6 @@ interface Char123LocaleChar125DocsRouteRouteChildren {
 
 const Char123LocaleChar125DocsRouteRouteChildren: Char123LocaleChar125DocsRouteRouteChildren =
   {
-    Char123LocaleChar125DocsPrivacyNoticeRoute:
-      Char123LocaleChar125DocsPrivacyNoticeRoute,
-    Char123LocaleChar125DocsPrivacyNoticeDotmdRoute:
-      Char123LocaleChar125DocsPrivacyNoticeDotmdRoute,
-    Char123LocaleChar125DocsTermsOfServiceRoute:
-      Char123LocaleChar125DocsTermsOfServiceRoute,
-    Char123LocaleChar125DocsTermsOfServiceDotmdRoute:
-      Char123LocaleChar125DocsTermsOfServiceDotmdRoute,
     Char123LocaleChar125DocsBlogSplatRoute:
       Char123LocaleChar125DocsBlogSplatRoute,
     Char123LocaleChar125DocsBlogSearchRoute:
@@ -749,31 +504,9 @@ const Char123LocaleChar125DocsRouteRouteWithChildren =
     Char123LocaleChar125DocsRouteRouteChildren,
   )
 
-interface Char123LocaleChar125PlaygroundRouteRouteChildren {
-  Char123LocaleChar125PlaygroundPlaygroundRoute: typeof Char123LocaleChar125PlaygroundPlaygroundRoute
-}
-
-const Char123LocaleChar125PlaygroundRouteRouteChildren: Char123LocaleChar125PlaygroundRouteRouteChildren =
-  {
-    Char123LocaleChar125PlaygroundPlaygroundRoute:
-      Char123LocaleChar125PlaygroundPlaygroundRoute,
-  }
-
-const Char123LocaleChar125PlaygroundRouteRouteWithChildren =
-  Char123LocaleChar125PlaygroundRouteRoute._addFileChildren(
-    Char123LocaleChar125PlaygroundRouteRouteChildren,
-  )
-
 interface Char123LocaleChar125RouteRouteChildren {
   Char123LocaleChar125DocsRouteRoute: typeof Char123LocaleChar125DocsRouteRouteWithChildren
-  Char123LocaleChar125PlaygroundRouteRoute: typeof Char123LocaleChar125PlaygroundRouteRouteWithChildren
   Char123LocaleChar125SplatRoute: typeof Char123LocaleChar125SplatRoute
-  Char123LocaleChar125CmsRoute: typeof Char123LocaleChar125CmsRoute
-  Char123LocaleChar125ContributorsRoute: typeof Char123LocaleChar125ContributorsRoute
-  Char123LocaleChar125DemoRoute: typeof Char123LocaleChar125DemoRoute
-  Char123LocaleChar125I18nSeoScannerRoute: typeof Char123LocaleChar125I18nSeoScannerRoute
-  Char123LocaleChar125TmsRoute: typeof Char123LocaleChar125TmsRoute
-  Char123LocaleChar125TranslateRoute: typeof Char123LocaleChar125TranslateRoute
   Char123LocaleChar125IndexRoute: typeof Char123LocaleChar125IndexRoute
   Char123LocaleChar125BlogRawSplatRoute: typeof Char123LocaleChar125BlogRawSplatRoute
   Char123LocaleChar125DocRawSplatRoute: typeof Char123LocaleChar125DocRawSplatRoute
@@ -784,17 +517,7 @@ const Char123LocaleChar125RouteRouteChildren: Char123LocaleChar125RouteRouteChil
   {
     Char123LocaleChar125DocsRouteRoute:
       Char123LocaleChar125DocsRouteRouteWithChildren,
-    Char123LocaleChar125PlaygroundRouteRoute:
-      Char123LocaleChar125PlaygroundRouteRouteWithChildren,
     Char123LocaleChar125SplatRoute: Char123LocaleChar125SplatRoute,
-    Char123LocaleChar125CmsRoute: Char123LocaleChar125CmsRoute,
-    Char123LocaleChar125ContributorsRoute:
-      Char123LocaleChar125ContributorsRoute,
-    Char123LocaleChar125DemoRoute: Char123LocaleChar125DemoRoute,
-    Char123LocaleChar125I18nSeoScannerRoute:
-      Char123LocaleChar125I18nSeoScannerRoute,
-    Char123LocaleChar125TmsRoute: Char123LocaleChar125TmsRoute,
-    Char123LocaleChar125TranslateRoute: Char123LocaleChar125TranslateRoute,
     Char123LocaleChar125IndexRoute: Char123LocaleChar125IndexRoute,
     Char123LocaleChar125BlogRawSplatRoute:
       Char123LocaleChar125BlogRawSplatRoute,

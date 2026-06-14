@@ -73,13 +73,13 @@
     "watch": "webpack --config ./webpack.config.ts --watch"
   },
   "dependencies": {
-    "@intlayer/config": "workspace:*",
-    "@intlayer/core": "workspace:*",
-    "@intlayer/types": "workspace:*"
+    "@intlayer/config": "latest",
+    "@intlayer/core": "latest",
+    "@intlayer/types": "latest"
   },
   "devDependencies": {
-    "@intlayer/api": "workspace:*",
-    "@intlayer/cli": "workspace:*",
+    "@intlayer/api": "latest",
+    "@intlayer/cli": "latest",
     "@types/node": "25.9.3",
     "@utils/ts-config": "workspace:*",
     "@utils/ts-config-types": "workspace:*",

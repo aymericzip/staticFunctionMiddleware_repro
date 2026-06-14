@@ -1,1 +1,0 @@
-export { DashboardLocalizationScanner } from './DashboardLocalizationScanner';
